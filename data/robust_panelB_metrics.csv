@@ -1,0 +1,5 @@
+metric,arm2_mean,arm2_std,arm3_mean,arm3_std
+best_rel_bw,1.0138,0.0171,1.0322,0.0083
+first_gt_nominal_eval,17.0,2.8983,4.2,1.4697
+n_beat_nominal_of20,1.8,1.3266,10.2,2.7129
+mean_score,0.5801,0.0893,0.734,0.4344

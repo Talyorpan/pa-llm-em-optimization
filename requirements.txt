@@ -1,0 +1,9 @@
+# System-Python side (optimizers + geometry). The EM/HB side uses the ADS 2027
+# bundled Python (keysight.ads), which is NOT pip-installable and needs a licensed
+# ADS install; see README.
+optuna>=3.0
+openai>=1.0
+gdstk>=0.9
+shapely>=2.0
+matplotlib>=3.5
+numpy>=1.23

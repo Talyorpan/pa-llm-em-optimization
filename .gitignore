@@ -1,0 +1,28 @@
+# ---- secrets: never commit the API key ----
+*ADS_DS_KEY*
+*.key
+.env
+.env.*
+secrets.*
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---- ADS / EM scratch & vendor artifacts (do not publish) ----
+*.oa
+simulation/
+*_MomUW.ds
+em%Model/
+em%Setup/
+*.log.zip
+proj.*
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini

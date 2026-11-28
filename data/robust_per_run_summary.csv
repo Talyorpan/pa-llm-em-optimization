@@ -1,0 +1,11 @@
+arm,run,best_rel_bw,first_gt_nominal_eval,n_beat_of20,mean_score
+Arm2,arm2_s1.csv,1.0233,15,2,0.6366
+Arm2,arm2_s2.csv,1.0233,15,2,0.6619
+Arm2,arm2_s3.csv,0.9879,21,0,0.4228
+Arm2,arm2_s4.csv,1.0,20,1,0.5396
+Arm2,arm2_s42.csv,1.0345,14,4,0.6397
+Arm3,arm3_r1.csv,1.0454,4,14,0.9873
+Arm3,arm3_r2.csv,1.0345,4,12,0.9471
+Arm3,arm3_r3.csv,1.0233,3,10,0.9551
+Arm3,arm3_r4.csv,1.0345,3,6,-0.1335
+Arm3,arm3_r5.csv,1.0233,7,9,0.9142
