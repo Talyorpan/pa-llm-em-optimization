@@ -6,11 +6,10 @@ authors:
     given-names: Zhenhang
     affiliation: "Zhejiang University"
 version: "1.0.0"
-date-released: "2026-11-23"
+date-released: "2026-11-28"
 license: MIT
-# DOI will be filled in after the Zenodo archive is created:
 repository-code: "https://github.com/Talyorpan/pa-llm-em-optimization"
-# doi: "10.5281/zenodo.XXXXXXX"
+doi: "10.5281/zenodo.24631105"
 preferred-citation:
   type: article
   title: "Design of a Broadband Power Amplifier With LLM-in-the-Loop Electromagnetic Optimization"
