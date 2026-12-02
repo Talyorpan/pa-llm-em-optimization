@@ -1,0 +1,15 @@
+[
+ {
+  "arm": "cmaes",
+  "seed": 4,
+  "budget": 20,
+  "dry_run": false,
+  "max_invalid": 200,
+  "python": "3.10.10",
+  "sigma0_unit": 0.1,
+  "popsize": "default",
+  "cmaes": "0.13.1",
+  "launched": "2026-12-02 03:35:52",
+  "resumed_from_evals": 0
+ }
+]

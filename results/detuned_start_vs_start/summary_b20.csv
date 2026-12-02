@@ -1,0 +1,4 @@
+group,label,n,best_median,best_mean,best_sd,success,first_beat_km_median,n_beat_mean,invalid_mean,noband_mean,failed_total,wall_h_mean,ktok_mean
+B2,Nominal perturbation,5,0.97561,0.9657928,0.023505161426801563,5/5,4,5.8,0.0,0.0,0,0.2916833333333333,0.0
+B3,CMA-ES,5,0.987952,0.9903596,0.021200452407908688,5/5,4,10.2,0.0,0.0,0,0.2835722222222222,0.0
+L0,"LLM, full feedback",5,0.987952,0.9899138000000001,0.036013330333364076,5/5,4,14.8,1.0,0.0,0,0.6349444444444445,208.4566

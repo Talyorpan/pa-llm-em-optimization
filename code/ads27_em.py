@@ -21,7 +21,7 @@ Usage:  <ADS2027>\\tools\\python\\python.exe ads27_em.py <cell> [--ws W --lib L 
 import os, sys, time, subprocess, argparse, math
 
 ADS = os.environ.get("HPEESOF_DIR", r"D:\Program Files\Keysight\ADS2027")
-WS  = os.environ.get("ADS_WS", os.path.join(os.path.expanduser("~"), "ADS_workspaces", "ads27_tl37_wrk"))
+WS  = os.environ.get("ADS_WS", r"C:\path\to\ADS_workspace")
 LIB = "F_lib"
 PRODUCT = "b_ads_inclusive"   # from ADS_PRODSEL_PREVIOUS (ADS Inclusive, has Momentum)
 

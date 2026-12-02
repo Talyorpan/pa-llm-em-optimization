@@ -21,7 +21,7 @@ CLI:  python ads27_emmodel.py <cell> --template cell_1 [--ws W --lib L]
 """
 import os, shutil, zipfile
 
-WS  = os.environ.get("ADS_WS", os.path.join(os.path.expanduser("~"), "ADS_workspaces", "ads27_tl37_wrk"))
+WS  = os.environ.get("ADS_WS", r"C:\path\to\ADS_workspace")
 LIB = "F_lib"
 STRUCT = ["eesof_em_model.file", "master.tag", "emDataOptions.xml",
           "model.ndx", "emDataIndex.xml"]

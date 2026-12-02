@@ -1,8 +1,8 @@
 # Programs used in this experiment (LLM vs standard-algorithm PA OMN optimization)
 
 Two Python interpreters:
-- **SYS_PY** = path to a Python 3.10+ interpreter with `optuna`, `openai`, `gdstk`, and `shapely` — runs the optimizers and geometry tools.
-- **ADS_PY** = `<ADS installation>/tools/python/python.exe` (`keysight.ads`) — runs EM/HB inside ADS.
+- **SYS_PY** = your system Python 3.10+ (env `SYS_PY`) (has optuna, openai, gdstk, shapely) — runs the optimizers and the geometry tools.
+- **ADS_PY** = `D:\Program Files\Keysight\ADS2027\tools\python\python.exe` (keysight.ads) — runs EM/HB inside ADS.
 - Determinism: EM/HB forced single-thread (`OMP/MKL/OPENBLAS/ADS/HPEESOF_MOM_NUM_THREADS=1`, `max_threads_per_job=1`).
 
 Call chain:
@@ -61,3 +61,16 @@ Call chain:
 ## Not used in this experiment (legacy / other bases)
 `ads27_efj2_build.py`, `ads27_gen_efj2.py` (EFJ2 base, superseded), `ads27_gen_geometry.py`, `ads27_circuit_lf.py`, `ads27_simulate.py` (standalone OMN S-param), `ads27_recon_outtest.py`, `ads27_recon_slot.py`, `ads27_fix_tech.py`, `ads27_flow.py`, `ads27_import_gds.py`, `ads27_ports.py`, `ads27_symbol.py`, `em_setup_batch.py`, `import_gds_batch.py`.
 Utility (optional): `ads27_show_ds.py` (inspect a dataset).
+
+---
+
+## E. Supplementary experiments (v2, SYS_PY)
+| Script | Role |
+|---|---|
+| `supp_common.py` | Shared evaluator wrapper (calls `ads27_eval_outnet.py`, rescores at Pin = 30 dBm), budget accounting, resumable CSV logging, start-point handling (`--start nominal|hard`), synthetic objective for `--dry-run`. |
+| `supp_baselines.py` | Baselines: `tpe10`, `tpe3`, `perturb` (Gaussian around the start), `cmaes` (CMA-ES from the start). Deterministic per seed; resumes by replaying the log. |
+| `supp_llm.py` | LLM arms with prompt v2: `--feedback full|scalar`, `--history on|off`, `--anon`; logs every proposal, reasoning and token count to `*_proposals.jsonl`. |
+| `supp_batch.py` | Runs the configuration matrix serially (`--tier rec|full|2|hard`), skips finished runs, resumes interrupted ones. |
+| `make_hard_start.py` | Builds the detuned start point (`data/hard_start.json`). |
+| `supp_analyze.py` | Per-run metrics, group summaries, Mann–Whitney / log-rank tests with Holm correction, diagnostic figures. |
+| `make_fig3.py` | Fig. 3 of the paper and its data table. |

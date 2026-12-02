@@ -14,7 +14,7 @@ import os, json, shutil, subprocess, argparse
 import ads27_emsetup_clone as emclone, ads27_em
 from ads27_outnet_build import import_gds, place_ports_fixed, _enc
 
-WS = os.environ.get("ADS_WS", os.path.join(os.path.expanduser("~"), "ADS_workspaces", "F_wrk_agent"))
+WS = os.environ.get("ADS_WS", r"C:\path\to\ADS_workspace")
 LIB = "F_lib"
 TEMPLATE = "agent_out3"          # SIO, lowercase, in Agent_lay; EM template + transplant target
 HERE = os.path.dirname(os.path.abspath(__file__))

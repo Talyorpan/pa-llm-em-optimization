@@ -14,7 +14,7 @@ CLI:  python ads27_emsetup_clone.py <target_cell> [--template cell_1 --ws W --li
 """
 import os, shutil
 
-WS  = os.environ.get("ADS_WS", os.path.join(os.path.expanduser("~"), "ADS_workspaces", "ads27_tl37_wrk"))
+WS  = os.environ.get("ADS_WS", r"C:\path\to\ADS_workspace")
 LIB = "F_lib"
 
 def _enc_cell(cell):

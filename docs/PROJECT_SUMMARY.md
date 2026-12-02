@@ -1,3 +1,5 @@
+> **Note (v2).** Written for v1. For the current experimental conclusions see the top-level README and `results/`.
+
 # Project Summary — LLM-Assisted vs. Standard-Algorithm Optimization of a PA Output Matching Network
 
 ## 1. What this project is

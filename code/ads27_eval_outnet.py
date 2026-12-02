@@ -19,7 +19,7 @@ import ads27_a3_build as bld          # agent_out3 strong base (16-port, SIO, ~0
 import ads27_circuit_sim as cs
 import ads27_eval as ev   # reuse compute_objective + _read_metrics_csv
 
-WS = os.environ.get("ADS_WS", os.path.join(os.path.expanduser("~"), "ADS_workspaces", "F_wrk_agent"))
+WS = os.environ.get("ADS_WS", r"C:\path\to\ADS_workspace")
 LIB = "F_lib"
 SCH = "Agent_lay"                 # whole-PA testbench (output net = agent_out3)
 COMPUTE_CID = "a3_gen"            # lowercase EM compute cell; build transplants into agent_out3

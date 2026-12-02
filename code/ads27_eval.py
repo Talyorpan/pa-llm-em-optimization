@@ -103,14 +103,14 @@ def _read_metrics_csv(path):
             rows = [r for r in rows if r["Pin_dBm"] == pins[-1]]
     return rows
 
-WS  = os.environ.get("ADS_WS", os.path.join(os.path.expanduser("~"), "ADS_workspaces", "F_wrk_agent"))
+WS  = os.environ.get("ADS_WS", r"C:\path\to\ADS_workspace")
 LIB = "F_lib"
 SCH = "Agent_c"
 TEMPLATE = "tl37_smoke_001"
 HERE = os.path.dirname(os.path.abspath(__file__))
 ADS_DIR = os.environ.get("HPEESOF_DIR", r"D:\Program Files\Keysight\ADS2027")
 ADS_PY  = os.path.join(ADS_DIR, "tools", "python", "python.exe")   # has keysight.ads
-SYS_PY  = os.environ.get("SYS_PY", "python")  # must point to an interpreter with gdstk
+SYS_PY  = os.environ.get("SYS_PY", "python")  # has gdstk
 
 def lf_eval(params, cid, nseg=12, ws=WS, lib=LIB, sch=SCH):
     """LF: params -> geometry -> stepped-MLIN OMN_LF in Agent_c -> HB -> objective.

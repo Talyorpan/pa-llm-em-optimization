@@ -1,0 +1,42 @@
+[
+ {
+  "arm": "L0",
+  "run": 0,
+  "prompt_version": "v2",
+  "feedback": "full",
+  "history": "on",
+  "anon": false,
+  "model_requested": "deepseek-flash",
+  "temperature": 1.0,
+  "max_tokens": 16000,
+  "budget": 20,
+  "max_invalid": 100,
+  "dry_run": false,
+  "mock_llm": false,
+  "base_url": "https://api.deepseek.com",
+  "start": "hard",
+  "start_score": 0.603174603174603,
+  "launched": "2026-12-02 10:27:35",
+  "resumed_from_evals": 0
+ },
+ {
+  "arm": "L0",
+  "run": 0,
+  "prompt_version": "v2",
+  "feedback": "full",
+  "history": "on",
+  "anon": false,
+  "model_requested": "deepseek-flash",
+  "temperature": 1.0,
+  "max_tokens": 16000,
+  "budget": 20,
+  "max_invalid": 100,
+  "dry_run": false,
+  "mock_llm": false,
+  "base_url": "https://api.deepseek.com",
+  "start": "hard",
+  "start_score": 0.603174603174603,
+  "launched": "2026-12-02 11:41:30",
+  "resumed_from_evals": 12
+ }
+]

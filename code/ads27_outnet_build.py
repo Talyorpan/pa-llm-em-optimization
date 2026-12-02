@@ -22,7 +22,7 @@ from keysight.ads import de
 from keysight.ads.de import db_uu
 import ads27_emsetup_clone as emclone, ads27_em, ads27_emmodel
 
-WS = os.environ.get("ADS_WS", os.path.join(os.path.expanduser("~"), "ADS_workspaces", "F_wrk_agent"))
+WS = os.environ.get("ADS_WS", r"C:\path\to\ADS_workspace")
 LIB = "F_lib"
 TEMPLATE = "agent_out_real"          # user's working 6-port cell (in Agent_lay as X6):
                                      # clone its emSetup, build emModel from it, and

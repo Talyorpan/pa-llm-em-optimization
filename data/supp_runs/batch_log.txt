@@ -1,0 +1,31 @@
+# Batch log of the supplementary experiment (tier "rec"), reconstructed.
+# The original supp_batch.log was deleted by mistake on 2026-12-02 during a test of the
+# poor-start scripts; these lines are copied from the console output recorded in the
+# working session. Per-evaluation timing is still in the wall_s column of every run CSV.
+# Format: finish time, group, run, budget, exit code, evaluations done, run wall time.
+2026-12-01 16:49:30 B2 run=0 budget=20 rc=0 done=20/20 962s
+2026-12-01 17:06:29 B3 run=0 budget=20 rc=0 done=20/20 1019s
+2026-12-01 17:40:45 L0 run=0 budget=20 rc=0 done=20/20 2056s
+2026-12-01 18:19:09 L1 run=0 budget=20 rc=0 done=20/20 2304s
+2026-12-01 19:15:21 L2 run=0 budget=20 rc=1 done=17/20 3372s   # DeepSeek API timed out 5 times
+2026-12-01 19:34:46 B2 run=1 budget=20 rc=0 done=20/20 1165s
+2026-12-01 19:54:11 B3 run=1 budget=20 rc=0 done=20/20 1165s
+2026-12-01 20:28:29 L0 run=1 budget=20 rc=0 done=20/20 2059s
+2026-12-01 21:07:21 L1 run=1 budget=20 rc=0 done=20/20 2331s
+2026-12-01 21:55:11 L2 run=1 budget=20 rc=0 done=20/20 2870s
+2026-12-01 22:11:25 B2 run=2 budget=20 rc=0 done=20/20 975s
+2026-12-01 22:27:22 B3 run=2 budget=20 rc=0 done=20/20 957s
+2026-12-01 23:00:08 L0 run=2 budget=20 rc=0 done=20/20 1967s
+2026-12-01 23:42:06 L1 run=2 budget=20 rc=0 done=20/20 2517s
+2026-12-02 00:33:23 L2 run=2 budget=20 rc=0 done=20/20 3077s
+2026-12-02 00:49:27 B2 run=3 budget=20 rc=0 done=20/20 964s
+2026-12-02 01:05:21 B3 run=3 budget=20 rc=0 done=20/20 954s
+2026-12-02 01:44:25 L0 run=3 budget=20 rc=0 done=20/20 2345s
+2026-12-02 02:24:59 L1 run=3 budget=20 rc=0 done=20/20 2434s
+2026-12-02 03:20:09 L2 run=3 budget=20 rc=0 done=20/20 3310s
+2026-12-02 03:35:49 B2 run=4 budget=20 rc=0 done=20/20 941s
+2026-12-02 03:51:57 B3 run=4 budget=20 rc=0 done=20/20 968s
+2026-12-02 04:41:35 L0 run=4 budget=20 rc=0 done=20/20 2978s
+2026-12-02 05:26:41 L1 run=4 budget=20 rc=0 done=20/20 2706s
+2026-12-02 06:21:04 L2 run=4 budget=20 rc=0 done=20/20 3263s
+2026-12-02 07:46:13 L2 run=0 budget=20 rc=0 done=20/20 638s     # resumed: last 3 evaluations

@@ -22,7 +22,7 @@ from keysight.ads.de import db_uu
 from keysight.ads.experimental_simulation import hpc
 import keysight.ads.dataset as ds
 
-WS  = os.environ.get("ADS_WS", os.path.join(os.path.expanduser("~"), "ADS_workspaces", "F_wrk_agent"))
+WS  = os.environ.get("ADS_WS", r"C:\path\to\ADS_workspace")
 LIB = "F_lib"
 SCH = "Agent_c"            # the PA testbench schematic cell
 SLOT_LABELS = ("OMN_IN", "OMN_OUT")   # stable wire labels marking the OMN slot

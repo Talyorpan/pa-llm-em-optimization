@@ -1,0 +1,15 @@
+[
+ {
+  "arm": "perturb",
+  "seed": 4,
+  "budget": 20,
+  "dry_run": false,
+  "start": "hard",
+  "start_score": 0.603174603174603,
+  "max_invalid": 200,
+  "python": "3.10.10",
+  "sigma_frac_of_range": 0.08,
+  "launched": "2026-12-02 15:52:12",
+  "resumed_from_evals": 0
+ }
+]

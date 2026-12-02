@@ -26,3 +26,7 @@ proj.*
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# ---- dry-run / smoke-test output of the supplementary scripts ----
+data/*_dry/
+data/supp_batch.log

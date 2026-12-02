@@ -5,10 +5,11 @@ authors:
   - family-names: Zhang
     given-names: Zhenhang
     affiliation: "Zhejiang University"
-version: "1.0.0"
-date-released: "2026-11-28"
+version: "2.0.0"
+date-released: "2026-12-02"
 license: MIT
 repository-code: "https://github.com/Talyorpan/pa-llm-em-optimization"
+# Zenodo assigns a new version DOI to v2.0.0; the concept DOI cited in the paper is kept below.
 doi: "10.5281/zenodo.24631105"
 preferred-citation:
   type: article

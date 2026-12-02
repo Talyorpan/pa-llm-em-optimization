@@ -1,0 +1,42 @@
+# Prompt v2, L0 from the detuned start
+# Example history = first 3 evaluations of the indicated run.
+
+===== SYSTEM =====
+You are an optimizer tuning a power-amplifier output matching network. Maximize rel_bw = 2*(FH-FL)/(FH+FL) of the LONGEST CONTINUOUS frequency band where Pout>=40 dBm AND drain efficiency DE>=60% at EVERY swept point in it (a sub-spec point breaks the band). In-band gain flatness (peak-to-peak, dB) must stay <= 2.5 dB; it is penalized 1.0 per dB above 2.5. score = rel_bw - max(0, flatness-2.5); a point with no qualifying band scores -1. Maximize score. There are 24 variables: 7 microstrip segments, each with W (width, mm), a1 and b1 (CSTL edge-shape coefficients; a1=b1=0 is a straight uniform line), plus the physical lengths L (mm) of the 3 shunt open stubs TL35_L, TL38_L, TL40_L. TL22/TL39/TL37/TL36 form the main series line (transistor drain -> output); TL35/TL38/TL40 are the shunt stubs. The starting point is a detuned design scoring about 0.60; you must find a BETTER point. Reason about the history, then output only the JSON point.
+
+===== USER =====
+Search space (variable: [min, max]):
+  TL22_W: [2.340, 5.850]
+  TL22_a1: [-0.300, 0.300]
+  TL22_b1: [-0.200, 0.200]
+  TL39_W: [1.860, 4.650]
+  TL39_a1: [-0.300, 0.300]
+  TL39_b1: [-0.200, 0.200]
+  TL37_W: [1.680, 4.200]
+  TL37_a1: [-0.300, 0.300]
+  TL37_b1: [-0.200, 0.200]
+  TL36_W: [1.320, 3.300]
+  TL36_a1: [-0.300, 0.300]
+  TL36_b1: [-0.200, 0.200]
+  TL35_W: [0.840, 2.100]
+  TL35_a1: [-0.300, 0.300]
+  TL35_b1: [-0.200, 0.200]
+  TL38_W: [0.840, 2.100]
+  TL38_a1: [-0.300, 0.300]
+  TL38_b1: [-0.200, 0.200]
+  TL40_W: [0.780, 1.950]
+  TL40_a1: [-0.300, 0.300]
+  TL40_b1: [-0.200, 0.200]
+  TL35_L: [2.520, 10.080]
+  TL38_L: [2.680, 10.720]
+  TL40_L: [0.880, 3.520]
+
+Starting point: {"TL22_W": 3.373, "TL22_a1": 0.09, "TL22_b1": -0.06, "TL39_W": 2.682, "TL39_a1": 0.09, "TL39_b1": 0.06, "TL37_W": 2.422, "TL37_a1": 0.09, "TL37_b1": -0.06, "TL36_W": 2.497, "TL36_a1": -0.09, "TL36_b1": 0.06, "TL35_W": 1.589, "TL35_a1": -0.09, "TL35_b1": 0.06, "TL38_W": 1.589, "TL38_a1": -0.09, "TL38_b1": 0.06, "TL40_W": 1.476, "TL40_a1": 0.09, "TL40_b1": -0.06, "TL35_L": 5.166, "TL38_L": 7.906, "TL40_L": 2.596}
+
+Evaluated so far (most recent last):
+  #1 score=0.6032 rel_bw=0.603 flat=1.91 band=[1.10,2.05] params={"TL22_W": 3.373, "TL22_a1": 0.09, "TL22_b1": -0.06, "TL39_W": 2.682, "TL39_a1": 0.09, "TL39_b1": 0.06, "TL37_W": 2.422, "TL37_a1": 0.09, "TL37_b1": -0.06, "TL36_W": 2.497, "TL36_a1": -0.09, "TL36_b1": 0.06, "TL35_W": 1.589, "TL35_a1": -0.09, "TL35_b1": 0.06, "TL38_W": 1.589, "TL38_a1": -0.09, "TL38_b1": 0.06, "TL40_W": 1.476, "TL40_a1": 0.09, "TL40_b1": -0.06, "TL35_L": 5.166, "TL38_L": 7.906, "TL40_L": 2.596}
+  #2 score=0.3030 rel_bw=0.303 flat=2.12 band=[2.10,2.85] params={"TL22_W": 3.373, "TL22_a1": 0.09, "TL22_b1": -0.06, "TL39_W": 2.682, "TL39_a1": 0.09, "TL39_b1": 0.06, "TL37_W": 2.422, "TL37_a1": 0.09, "TL37_b1": -0.06, "TL36_W": 2.497, "TL36_a1": -0.09, "TL36_b1": 0.06, "TL35_W": 1.589, "TL35_a1": -0.09, "TL35_b1": 0.06, "TL38_W": 1.589, "TL38_a1": -0.09, "TL38_b1": 0.06, "TL40_W": 1.476, "TL40_a1": 0.09, "TL40_b1": -0.06, "TL35_L": 5.65, "TL38_L": 8.4, "TL40_L": 2.596}
+  #3 score=0.6032 rel_bw=0.603 flat=1.94 band=[1.10,2.05] params={"TL22_W": 3.373, "TL22_a1": 0.09, "TL22_b1": -0.06, "TL39_W": 2.682, "TL39_a1": 0.09, "TL39_b1": 0.06, "TL37_W": 2.422, "TL37_a1": 0.09, "TL37_b1": -0.06, "TL36_W": 2.497, "TL36_a1": -0.09, "TL36_b1": 0.06, "TL35_W": 1.589, "TL35_a1": -0.09, "TL35_b1": 0.06, "TL38_W": 1.589, "TL38_a1": -0.09, "TL38_b1": 0.06, "TL40_W": 1.476, "TL40_a1": 0.09, "TL40_b1": -0.06, "TL35_L": 5.166, "TL38_L": 7.906, "TL40_L": 2.2}
+
+Propose the NEXT single point to evaluate. Return a JSON object with EXACTLY these 24 keys: TL22_W, TL22_a1, TL22_b1, TL39_W, TL39_a1, TL39_b1, TL37_W, TL37_a1, TL37_b1, TL36_W, TL36_a1, TL36_b1, TL35_W, TL35_a1, TL35_b1, TL38_W, TL38_a1, TL38_b1, TL40_W, TL40_a1, TL40_b1, TL35_L, TL38_L, TL40_L. Each value a number within its bounds. Output JSON only.
+

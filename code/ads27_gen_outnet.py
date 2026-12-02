@@ -16,7 +16,7 @@ Units: MIL. Run with SYSTEM python (gdstk). W params in mm, LP1 in mm.
 CLI:  python ads27_gen_outnet.py --out <gds>
         [--params '{"TL22":[W,a1,b1],...,"TL17":[LP1_mm]}']
 """
-import os, json, math, argparse
+import json, math, argparse
 
 MIL = 1.0 / 0.0254
 MAIN = {   # 7 optimized CSTL segments: name -> bbox (x1,y1,x2,y2) MIL
@@ -44,10 +44,7 @@ TL17_Y0   = 104.3         # TL17 bottom (meets Cros1 up-arm)
 LP1_NOM_MM = 11.5         # TL17 nominal length (= 452.8 mil, Agent_c2)
 # bias/bend block (Tee14+TL30+Curve2+TL29) taken verbatim from this real-pcell GDS;
 # its local frame: x starts at 0, y already global. Placed at (BIAS_DX, dy=LP1 delta).
-BIAS_GDS = os.environ.get(
-    "BIAS_GDS",
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "out_bias.gds"),
-)
+BIAS_GDS  = os.environ.get("BIAS_GDS", r"C:\path\to\out_bias.gds")
 BIAS_DX   = -1118.1       # local x=0 -> global x of Tee14 left edge
 BIAS_Y_IN = 557.1         # block's TL17-side edge (nominal); shifts with LP1
 
@@ -116,11 +113,6 @@ def generate(params, out_gds, cell="Agent_out_gen"):
         polys.append(gdstk.Polygon(_rect(x1, y1, x2, y2)))
     # bias/bend block: real pcell geometry, translated (BIAS_DX, dy) to connect to TL17 top
     dy = tl17_top - BIAS_Y_IN
-    if not os.path.isfile(BIAS_GDS):
-        raise RuntimeError(
-            "BIAS_GDS not found. Set the BIAS_GDS environment variable to the "
-            "author-provided out_bias.gds file."
-        )
     blib = gdstk.read_gds(BIAS_GDS)
     bflat = blib.top_level()[0].copy("_bias").flatten()
     for p in bflat.polygons:
